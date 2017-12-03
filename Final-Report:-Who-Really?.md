@@ -27,24 +27,20 @@ Facial biometrics
 
 ### Personal Reflections
 
-*Jonas*
+#### *Jonas*
+
 This project sent me, Jonas Merlin Herbert McDuff Schumacher III, on a personal quest of self-discovery and epic adventure. I, in fact, did not write any code for any of this project. I discovered it, written with golden ink on ancient papyrus. I found these writings in a sacred chest buried under a dungeon in an old castle covered in ivy on an island. A blessed, sunny island. Surrounded by mist in the middle of a lost lake that one can only find if one wanders down a path through a shady wood in eastern Poland between two monstrous evil volcanoes following a sparkling unicorn that can be summoned by rapping The Draedle Song under a full blue moon. I gift it to the world, the most useful, the most interesting, the most valuable gift as a token of my eternal servitude to the betterment of our society and as a symbol of my eternal friendship with Her Majesty Kathryn, and her knights Sir Tyler and Sir Daniel. 
 
 
-*Daniel*
+#### *Daniel*
 I came to America in 1879, determined to start again after my discouraging failings at my self-start business ventures in my motherland Africa. Apparently, Ethiopia is not the proper climate to invest in an arctic zoo. Nor was I able to make any profit with my personal essential oils pyramid scheme. I heard of the great land of ‘Merica, so I left my homeland filled with hope, and came to the thriving metropolis of Allendale, MI, USA. Here I have started again. Renewed. Invigorted. Inspired. With this project, I have revolutioned all of modern technology, and I shall have the means to return to Africa, the home country, and, finally, bless those rains. 
 
-*Tyler*
+#### *Tyler*
 The business-centered, global, and societal benefits of this equity invested enterprise are authoritatively distinctive and economically sound. My goal-oriented contribution and interactive leadership skills were nothing short of principle-centered excellence. With this robust and synergistic technology, we can professionally deliver stand-alone vortals and holisticly scale best-of-breed outsourcing. While this top-of-the-line software monotonically parallels real-time client-based scenarios, our virtual products and web-enabled meta-services allow consumers to personally create scalable methodologies and authoritatively morph orthogonal convergence. Our end product is nothing short of optimal equity invested technology. All thanks to me. 
 
-*Kathryn*
-I went into this project assuming I had nothing more to learn, as arrogant as that sounds. I had a stable, enjoyable, and intelligent internship that I was thriving in, an offer for a full time position once I finished said internship, and every other class for the major completed. This project though was a real knock upside the head for me, and one I very much needed. It has taught me the true and very significant importance of communication, division of labor, and personal responsibility. A person needs to do what they have to to be contactable, responsible, and worth their salt. Prioritizing multiple important and time consuming areas of life. I learned a lot of this the hard way, but I can say I have learned it.Importance of communication when you are going through personal things so your teammates aren’t left in the lurch. 
+#### *Kathryn*
+I went into this project assuming there was nothing I could learn from it, as presumptuous as that sounds. I had a stable, enjoyable, and appropriately challenging internship that I was thriving in, an offer for a full time position once I finished said internship, and every other class for the major completed. This project though was a real knock upside the head for me, and one I very much needed. It has taught me the true and very significant importance of communication, division of labor, and personal responsibility. A person needs to do what they have to to be contactable, responsible, and worth their salt. Though this project I have discovered that I am pretty bad at prioritizing multiple majorly important and time consuming areas of life, and that is something I am working on now and will continue to work on for a long time to come. I learned a lot of this the hard way, but I *can* say I have learned it. When in a group, the importance of communication when you are going through personal things so your teammates aren’t left in the lurch, and quite frankly communication in general cannot be underestimated. 
+Additionally, I have refreshed all of my knowledge on machine learning (with an emphasis in facial biometrics), greatly improved my knowledge regarding web hosting on local machines and external sites, web development and networking, and use of GitHub and project management software. Turns out I had a lot to learn from this class after all. 
 
 
-
-
-Add a slide that’s my resume
-Former child 
-Collects dragon age
-Hire me
-
+Conclusion 
