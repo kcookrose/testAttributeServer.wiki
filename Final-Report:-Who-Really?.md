@@ -13,7 +13,7 @@ Users initially visit our hosted client, hosted on Heroku (a cloud platform as a
  
 > @Jonas I'm just reading your slack messages now about changing to separate sites and repos, so as soon as I post this I'll take a look and modify this a bit. Feel free to change all these explanations as you will, since you probably understand them best. 
 
-The system returns a JSON response to the server that displays each feature the image was analyzed for and the system's classification of it. Though its classifications are in no way guaranteed to be correct, the current training has them at an acceptable level of accuracy. 
+The system returns a JSON response to the server that displays each feature the image was analyzed for and the system's classification of it. Though its classifications are in no way guaranteed to be correct, the current training has them at an acceptable level of accuracy. The possibility of significantly increasing our training and algorithms to reach excellent levels of accuracy gives us excellent possibilities for future development of this project. 
 Our system can be depicted graphically in the following diagram.
 The entire system organization can be visualized in the following diagram (Figure 1). 
  
