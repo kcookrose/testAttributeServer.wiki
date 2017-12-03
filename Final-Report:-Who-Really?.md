@@ -17,13 +17,8 @@ The system returns a JSON response to the server that displays each feature the 
 Our system can be depicted graphically in the following diagram.
 The entire system organization can be visualized in the following diagram (Figure 1). 
  
-> This is on my laptop and as soon as I understand how Jonas has Heroku figured out I will quick finish it up and add an image here. 
+> I have a created a diagram much like the one in the example final report provided to us, but it is currently very wrong since we've changed the structure and hosting sites quite a bit since we've made it. As soon as we have all our repos and sites officially figured out, I'll finish it up and insert the picture here. Or make it available somewhere where you guys can change it too. 
 
-/get   one type will go to the client and it will connect to the server in the back, the entire thing on heroku 
-//reword 
-
-
-Facial biometrics 
 # ~~Human Attribute Finder~~  Neo-Mesozoic Octopus Classifier & Online Dating Service
 
 ### Personal Reflections
