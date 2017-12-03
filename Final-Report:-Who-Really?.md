@@ -39,9 +39,17 @@ During our development of this project we chose eight different principles from 
 
 Principle 2.01. _Provide service in their areas of competence, being honest and forthright about any limitations of their experience and education._
 
+> We should add an acknowledgement to the website saying that we are in no way experts and this software is not entirely reliable due to our inexperience, lack of professional assistance, and the fact that it was merely a school project. A disclaimer, of sorts. 
+
+Team _Who Really?_ chose to pursue a project in which we had decent knowledge it but what could in no way be considered expertise in order to advance our skills and learn how to produce a product of value that we didn't already know how to make. We made sure our services had potential applicable use in real-world situations, and made sure to add a disclaimer on our client facing site to our users so they would be aware of our limitations in experience and education.
+
 Principle 3.02. _Ensure proper and achievable goals and objectives for any project on which they work or propose._
 
+Once our team adjusted to using ZenHub and SCRUM project development, we were able to set reasonable objectives and goals and typically meet our self proposed deadlines. When we were unable to, we discussed said failures with each other and our superiors and collectively came up with an adjusted plan in order to still finish a worthwhile product with reasonable amounts of effort and usefulness. Adaptability was key, and we learned our own limitations in both knowledge, time, and communication. 
+
 Principle 3.10. _Ensure adequate testing, debugging, and review of software and related documents on which they work._
+
+
 
 Principle 5.02. _Ensure that software engineers are informed of standards before being held to them._
 
