@@ -38,13 +38,21 @@ The entire system organization can be visualized in the following diagram (Figur
 During our development of this project we chose eight different principles from the SECEEP to keep in mind and place specific emphasis on. While our success rates vary, having this document to reference and having standards to hold ourselves to assisted us in creating something we are proud of. 
 
 Principle 2.01. _Provide service in their areas of competence, being honest and forthright about any limitations of their experience and education._
+
 Principle 3.02. _Ensure proper and achievable goals and objectives for any project on which they work or propose._
+
 Principle 3.10. _Ensure adequate testing, debugging, and review of software and related documents on which they work._
+
 Principle 5.02. _Ensure that software engineers are informed of standards before being held to them._
+
 Principle 7.02. _Assist colleagues in professional development._
+
 Principle 7.03. _Credit fully the work of others and refrain from taking undue credit._
+
 Principle 7.08. _In situations outside of their own areas of competence, call upon the opinions of other professionals who have competence in that area._
+
 Principle 8.04. _Improve their understanding of the software and related documents on which they work and of the environment in which they will be used._
+
 
 ## Teamwork  Reflections
 
