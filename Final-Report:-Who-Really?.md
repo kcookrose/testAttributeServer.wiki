@@ -33,7 +33,7 @@ The entire system organization can be visualized in the following diagram (Figur
 
 > I will add this once I coordinate with Daniel and Jonas on how we officially want all the individual sections to work together, between Forge, Heroku, and GitHub. As well as once we decide how we officially want the client facing site appearance to look like. 
 
-## Software Engineering Code of Ethics and Professional Practice 
+##  Software Engineering Code of Ethics and Professional Practice
 
 During our development of this project we chose eight different principles from the SECEEP to keep in mind and place specific emphasis on. While our success rates vary, having this document to reference and having standards to hold ourselves to assisted us in creating something we are proud of. 
 
@@ -49,11 +49,17 @@ Once our team adjusted to using ZenHub and SCRUM project development, we were ab
 
 **Principle 3.10.** _Ensure adequate testing, debugging, and review of software and related documents on which they work._
 
+Team _Who Really?_ used incremental testing to find problems and bugs early on, rather than creating the project and bug fixing after potential completion. This saved us valuable time and, we believe, is a wise for of development. We also had various peers test use of the website and their own portraits to gain unbiased opinions on our product and help us identify problems we personally might not have noticed due to over-familiarity with the project. 
 
+> I say we had our friends test this even though we haven't yet. I'm going to have my roommates test this and give me their opinions. Feel free to have other people you guys know do the same!!!
 
 **Principle 5.02.** _Ensure that software engineers are informed of standards before being held to them._
 
+In our prospectus, before even beginning any work on this project, we read through the Software Engineering Code of Ethics and Professional Practice to familiarize ourselves with the standards we need to hold ourselves to and chose eight of them to place specific emphasis on, described both in the prospectus document found on the wiki `insert link to the prospectus wiki page` and in this final report. 
+
 **Principle 7.02.** _Assist colleagues in professional development._
+
+Only two of our team members had had any knowledge or experience with machine learning prior to this project, at least one of us had zero experience hosing web servers non-locally, and none of us were experts in web development. Through this project we all were able to help each other learn and grow, patiently explaining and teaching so we all could reach our best potential. ✨✨✨✨✨✨ GOLD STARS FOR EVERYONE ✨✨✨✨✨✨✨✨✨
 
 **Principle 7.03.** _Credit fully the work of others and refrain from taking undue credit._
 
