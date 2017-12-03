@@ -58,4 +58,4 @@ Additionally, I have refreshed all of my knowledge on machine learning (with an 
 
 ## Conclusion 
 
-~~I like cheese.~~ [Insert appropriate conclusion here once we have all the rest accurate and filled out appropriately.]
+~~I like cheese.~~ [Insert appropriate conclusion here once we have all the rest of the report accurately filled out appropriately.]
