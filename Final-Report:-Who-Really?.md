@@ -9,8 +9,9 @@ The _~~Nifty Racist Robot~~_ ... _~~Obviously-Not-Racist Human Attribute Identif
 
 ## Introduction
 
-Users initially visit our hosted client, hosted on Heroku (a cloud platform as a service) at https://whoreally.herokuapp.com/, whereupon they will have the option to select a portrait from their file system. This photo is then uploaded and passed to our server, also on Heroku, via carrier pigeons. 
-> @Jonas I'm not sure how you did this, feel free to correct/add/edit. 
+Users initially visit our hosted client, hosted on Heroku (a cloud platform as a service) at https://whoreally.herokuapp.com/, whereupon they will have the option to select a portrait from their file system. This photo is then uploaded and passed to our server, also on Heroku, via carrier pigeons.
+ 
+> @Jonas I'm just reading your slack messages now about changing to separate sites and repos, so as soon as I post this I'll take a look and modify this a bit. Feel free to change all these explanations as you will, since you probably understand them best. 
 
 The system returns a JSON response to the server that displays each feature the image was analyzed for and the system's classification of it. Though its classifications are in no way guaranteed to be correct, the current training has them at an acceptable level of accuracy. 
 Our system can be depicted graphically in the following diagram.
