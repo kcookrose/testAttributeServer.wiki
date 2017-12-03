@@ -21,7 +21,19 @@ The entire system organization can be visualized in the following diagram (Figur
 
 # ~~Human Attribute Finder~~  Neo-Mesozoic Octopus Classifier & Online Dating Service
 
-### Personal Reflections
+## Classifiers and Training 
+
+## Performance and Security
+
+## Web Applications and Deployment Methods
+
+## Software Engineering Code of Ethics and Professional Practice 
+holy shit what the fuck were these, I don't think we thought about them at all
+I'll get to this this afternoon 
+
+## Teamwork  Reflections
+
+### Personal Reflections (I already did these for you, I'm only helping)
 
 #### *Jonas*
 
