@@ -19,7 +19,7 @@ The entire system organization can be visualized in the following diagram (Figur
  
 > I have a created a diagram much like the one in the example final report provided to us, but it is currently very wrong since we've changed the structure and hosting sites quite a bit since we've made it. As soon as we have all our repos and sites officially figured out, I'll finish it up and insert the picture here. Or make it available somewhere where you guys can change it too. 
 
-# ~~Human Attribute Finder~~  Neo-Mesozoic Octopus Classifier & Online Dating Service
+# ~~Who Really?~~  Neo-Mesozoic Octopus Classifier & Online Dating Service
 
 ## Classifiers and Training 
 
