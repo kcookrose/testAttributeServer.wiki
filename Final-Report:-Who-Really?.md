@@ -21,9 +21,9 @@ The entire system organization can be visualized in the following diagram (Figur
 
 # ~~Who Really?~~  Neo-Mesozoic Octopus Classifier & Online Dating Service
 
-## Classifiers and Training 
+## Classifiers and Training, Tooling
 
-> @Jonas @Tyler, would you like me to fill this out or would you like to fill this section out yourselves since you have the most experience on this section of the project?
+> @Jonas @Tyler, would you like me to fill this out or would you like to fill this section out yourselves since you have the most experience on this section of the project? Either is fine with me, but if I do it I'll need you two to read it over and check it thoroughly for accuracy, haha
 
 ## Performance and Security
 
@@ -59,14 +59,19 @@ In our prospectus, before even beginning any work on this project, we read throu
 
 **Principle 7.02.** _Assist colleagues in professional development._
 
-Only two of our team members had had any knowledge or experience with machine learning prior to this project, at least one of us had zero experience hosing web servers non-locally, and none of us were experts in web development. Through this project we all were able to help each other learn and grow, patiently explaining and teaching so we all could reach our best potential. ✨✨✨✨✨✨ GOLD STARS FOR EVERYONE ✨✨✨✨✨✨✨✨✨
+Only two of our team members had had any knowledge or experience with machine learning prior to this project, at least one of us had zero experience hosting web servers non-locally, and none of us were experts in web development or applications. Through this project we all were able to help each other learn and grow, patiently explaining and teaching so we all could reach our best potential. ✨✨✨✨✨✨ GOLD STARS FOR EVERYONE ✨✨✨✨✨✨✨✨✨
 
 **Principle 7.03.** _Credit fully the work of others and refrain from taking undue credit._
 
+We plagiarized literally everything.
+
 **Principle 7.08.** _In situations outside of their own areas of competence, call upon the opinions of other professionals who have competence in that area._
+
+> Guys what informative websites and tutorials did we use? We should list them here and what we specifically gained from each one. 
 
 **Principle 8.04.** _Improve their understanding of the software and related documents on which they work and of the environment in which they will be used._
 
+Holy shit we learned so much. We hate Docker. We love python. We like Flask, but ended up not using it and using gunicorn instead. Heroku is pretty swell, and Forge is splendid for static web hosting with no server backend. Machine learning is the bees knees. Keras and Tensorflow make image processing and training hella easier. This section sounds very unprofessional but I want to know what other platforms and software we used before I finish this section. 
 
 ## Teamwork  Reflections
 
@@ -75,7 +80,7 @@ Working as a team distributed across the globe was a challenge that we didn't fu
 
 We build both a command line user interface for our application, as well as a web-hosted, more human readable one accessible from a browser and more suited to the less technically literate. 
 
-### Personal Reflections (I did these for you guys, you're welcome. I'm only helping)
+### Personal Reflections (I did these for you guys, you're welcome. I'm only helping.)
 
 #### *Jonas*
 
