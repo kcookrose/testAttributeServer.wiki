@@ -37,29 +37,29 @@ The entire system organization can be visualized in the following diagram (Figur
 
 During our development of this project we chose eight different principles from the SECEEP to keep in mind and place specific emphasis on. While our success rates vary, having this document to reference and having standards to hold ourselves to assisted us in creating something we are proud of. 
 
-Principle 2.01. _Provide service in their areas of competence, being honest and forthright about any limitations of their experience and education._
+**Principle 2.01.** _Provide service in their areas of competence, being honest and forthright about any limitations of their experience and education._
 
 > We should add an acknowledgement to the website saying that we are in no way experts and this software is not entirely reliable due to our inexperience, lack of professional assistance, and the fact that it was merely a school project. A disclaimer, of sorts. 
 
 Team _Who Really?_ chose to pursue a project in which we had decent knowledge it but what could in no way be considered expertise in order to advance our skills and learn how to produce a product of value that we didn't already know how to make. We made sure our services had potential applicable use in real-world situations, and made sure to add a disclaimer on our client facing site to our users so they would be aware of our limitations in experience and education.
 
-Principle 3.02. _Ensure proper and achievable goals and objectives for any project on which they work or propose._
+**Principle 3.02.** _Ensure proper and achievable goals and objectives for any project on which they work or propose._
 
 Once our team adjusted to using ZenHub and SCRUM project development, we were able to set reasonable objectives and goals and typically meet our self proposed deadlines. When we were unable to, we discussed said failures with each other and our superiors and collectively came up with an adjusted plan in order to still finish a worthwhile product with reasonable amounts of effort and usefulness. Adaptability was key, and we learned our own limitations in both knowledge, time, and communication. 
 
-Principle 3.10. _Ensure adequate testing, debugging, and review of software and related documents on which they work._
+**Principle 3.10.** _Ensure adequate testing, debugging, and review of software and related documents on which they work._
 
 
 
-Principle 5.02. _Ensure that software engineers are informed of standards before being held to them._
+**Principle 5.02.** _Ensure that software engineers are informed of standards before being held to them._
 
-Principle 7.02. _Assist colleagues in professional development._
+**Principle 7.02.** _Assist colleagues in professional development._
 
-Principle 7.03. _Credit fully the work of others and refrain from taking undue credit._
+**Principle 7.03.** _Credit fully the work of others and refrain from taking undue credit._
 
-Principle 7.08. _In situations outside of their own areas of competence, call upon the opinions of other professionals who have competence in that area._
+**Principle 7.08.** _In situations outside of their own areas of competence, call upon the opinions of other professionals who have competence in that area._
 
-Principle 8.04. _Improve their understanding of the software and related documents on which they work and of the environment in which they will be used._
+**Principle 8.04.** _Improve their understanding of the software and related documents on which they work and of the environment in which they will be used._
 
 
 ## Teamwork  Reflections
