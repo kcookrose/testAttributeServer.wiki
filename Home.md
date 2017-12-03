@@ -1,0 +1,45 @@
+### Prepared by: Jonas Schumacher, Daniel Wynalda, Tyler Paquet, Kathryn Cook, Barack Obama 
+
+## Abstract
+Feature recognition, a major field of study in artificial intelligence, is becoming more and more widespread in today's societies. Internationally, commercially, privately, and governmentally, machine learning is used to analyze digital images and video to identify symbols, shapes, and identities often better than humans themselves. This application has use in a myriad of industries-- security (facial, optical, fingerprint recognition), augmented reality, image searching, spam detection, medical diagnosis, facial tagging (e.g. Facebook photos),  motion sensing (video games), and more. For this capstone, we are focusing on the application of machine learning for facial recognition. 
+
+// Are we assuming the audience already knows what artifical intelligence is? 
+
+The ~~Nifty Racist Robot~~ ~~Obviously-Not-Racist Human Attribute Identifier~~ ~~Whore Ally~~ Who Really is our endeavor to make use of these concepts. Using pattern recognition and computational learning theory, we have created a series of neural networks that analyze a human portrait for recognizable features each has been trained to identify. This type of a system could be useful for facial profiling for law enforcement, security, or voter fraud elimination. We set out to learn, understand, and apply machine learning to a very realistic problem. With our final system, a user can visit a web application, upload a portrait of their choosing, and our system will send that image to a server, then through a series of classifiers that will analyze it for gender, ethnicity, and age features to the best of their ability. They will then report the results to the user in a meaningful and understandable way. Overall, we were decently successful. 
+
+## Introduction
+
+Users initially visit our hosted client, a hosted on 000webhostapp.com, whereupon they will have the option to select a portrait from their file system. This photo is then uploaded and sent to our server via carrier pigeons. The server 
+Our system can be depicted graphically in the following diagram.
+The entire system organization can be visualized in the following diagram (Figure 1).  
+
+/get   one type will go to the client and it will connect to the server in the back, the entire thing on heroku 
+//reword 
+
+
+Facial biometrics 
+# ~~Human Attribute Finder~~  Neo-Mesozoic Octopus Classifier & Online Dating Service
+
+### Personal Reflections
+
+*Jonas*
+This project sent me, Jonas Merlin Herbert McDuff Schumacher III, on a personal quest of self-discovery and epic adventure. I, in fact, did not write any code for any of this project. I discovered it, written with golden ink on ancient papyrus. I found these writings in a sacred chest buried under a dungeon in an old castle covered in ivy on an island. A blessed, sunny island. Surrounded by mist in the middle of a lost lake that one can only find if one wanders down a path through a shady wood in eastern Poland between two monstrous evil volcanoes following a sparkling unicorn that can be summoned by rapping The Draedle Song under a full blue moon. I gift it to the world, the most useful, the most interesting, the most valuable gift as a token of my eternal servitude to the betterment of our society and as a symbol of my eternal friendship with Her Majesty Kathryn, and her knights Sir Tyler and Sir Daniel. 
+
+
+*Daniel*
+I came to America in 1879, determined to start again after my discouraging failings at my self-start business ventures in my motherland Africa. Apparently, Ethiopia is not the proper climate to invest in an arctic zoo. Nor was I able to make any profit with my personal essential oils pyramid scheme. I heard of the great land of ‘Merica, so I left my homeland filled with hope, and came to the thriving metropolis of Allendale, MI, USA. Here I have started again. Renewed. Invigorted. Inspired. With this project, I have revolutioned all of modern technology, and I shall have the means to return to Africa, the home country, and, finally, bless those rains. 
+
+*Tyler*
+The business-centered, global, and societal benefits of this equity invested enterprise are authoritatively distinctive and economically sound. My goal-oriented contribution and interactive leadership skills were nothing short of principle-centered excellence. With this robust and synergistic technology, we can professionally deliver stand-alone vortals and holisticly scale best-of-breed outsourcing. While this top-of-the-line software monotonically parallels real-time client-based scenarios, our virtual products and web-enabled meta-services allow consumers to personally create scalable methodologies and authoritatively morph orthogonal convergence. Our end product is nothing short of optimal equity invested technology. All thanks to me. 
+
+*Kathryn*
+I went into this project assuming I had nothing more to learn, as arrogant as that sounds. I had a stable, enjoyable, and intelligent internship that I was thriving in, an offer for a full time position once I finished said internship, and every other class for the major completed. This project though was a real knock upside the head for me, and one I very much needed. It has taught me the true and very significant importance of communication, division of labor, and personal responsibility. A person needs to do what they have to to be contactable, responsible, and worth their salt. Prioritizing multiple important and time consuming areas of life. I learned a lot of this the hard way, but I can say I have learned it.Importance of communication when you are going through personal things so your teammates aren’t left in the lurch. 
+
+
+
+
+Add a slide that’s my resume
+Former child 
+Collects dragon age
+Hire me
+
