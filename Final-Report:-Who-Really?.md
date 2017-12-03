@@ -23,9 +23,15 @@ The entire system organization can be visualized in the following diagram (Figur
 
 ## Classifiers and Training 
 
+> @Jonas @Tyler, would you like me to fill this out or would you like to fill this section out yourselves since you have the most experience on this section of the project?
+
 ## Performance and Security
 
+> ..... Did we take this into account at all? If not, we can think of some ways to ensure users do not upload viruses or corrupted images. Heroku and GitHub probably also have some documentation we can reference on their security measures so we can assure our users that the websites we host our product on are reliable and safe. We should also probably add a disclosure that any uploaded images are not going to be saved, and will not be used for any purpose other than analysis for features and then the images will be discarded. 
+
 ## Web Applications and Deployment Methods
+
+> I will add this once I coordinate with Daniel and Jonas on how we officially want all the individual sections to work together, between Forge, Heroku, and GitHub. As well as once we decide how we officially want the client facing site appearance to look like. 
 
 ## Software Engineering Code of Ethics and Professional Practice 
 holy shit what the fuck were these, I don't think we thought about them at all
